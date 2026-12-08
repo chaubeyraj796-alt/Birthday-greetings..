@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffe7f0"><title>A Birthday Celebration for Aarohi</title>
+<style>
+:root{--pink:#f6a8c4;--rose:#c94f83;--deep:#87365c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(180deg,#fff8fb,#ffe6ef 42%,#fff7fa);color:#713a53;font-family:Georgia,serif;overflow-x:hidden}
+button{font:inherit;cursor:pointer;border:0}.petals{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}
+.petal{position:absolute;top:-40px;animation:fall linear infinite;opacity:.8}
+@keyframes fall{to{transform:translateY(110vh) rotate(420deg)}}
+header{min-height:88vh;display:grid;place-items:center;text-align:center;padding:35px 18px}
+.hero{max-width:720px}.eyebrow{font:12px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#b66b88}
+h1{font-size:clamp(43px,10vw,78px);line-height:1.02;color:var(--rose);margin:16px 0}
+.hero p{font-size:19px;line-height:1.65;max-width:540px;margin:15px auto 25px}
+.flowerline{font-size:35px;letter-spacing:5px}
+section{padding:62px 17px;max-width:900px;margin:auto;text-align:center}
+h2{font-size:clamp(30px,7vw,44px);color:var(--rose);margin:0 0 14px}
+.lead{font-size:17px;line-height:1.7;max-width:650px;margin:0 auto 28px}
+.panel{background:#ffffffdf;border:1px solid #f4c4d7;border-radius:28px;padding:26px 18px;box-shadow:0 14px 38px #a74a7017;margin:20px auto}
+.btn{background:linear-gradient(135deg,#d65c91,#b93e78);color:white;padding:14px 24px;border-radius:30px;box-shadow:0 8px 22px #b93e7833;margin:6px}
+.btn.secondary{background:#fff;color:#b7487a;border:1px solid #efb4cb}
+.hidden{display:none!important}.note{font-size:19px;line-height:1.9;white-space:pre-line}
+.signature{font-size:27px;font-style:italic;color:var(--rose);margin-top:18px}
+.envelope{width:190px;height:128px;margin:24px auto;background:#ee9fbd;position:relative;border-radius:9px;display:grid;place-items:center;box-shadow:0 12px 25px #8d3d5b24;cursor:pointer}
+.envelope:before{content:"";position:absolute;inset:0;background:#f8c0d3;clip-path:polygon(0 0,50% 60%,100% 0);transform-origin:top;transition:.5s;z-index:2;border-radius:9px 9px 0 0}
+.envelope:after{content:"";position:absolute;inset:0;background:#df7fa5;clip-path:polygon(0 100%,50% 48%,100% 100%);border-radius:0 0 9px 9px}
+.envelope span{z-index:3;font-size:38px}.envelope.open:before{transform:rotateX(180deg);z-index:0}
+.cake-area{display:flex;justify-content:center;align-items:center;min-height:265px;position:relative}
+.cake{position:relative;width:230px;height:220px}
+.plate{position:absolute;bottom:13px;left:0;width:230px;height:25px;background:linear-gradient(#fff,#e9c8d7);border-radius:50%;box-shadow:0 7px 12px #8d3d5b22}
+.layer{position:absolute;left:22px;width:186px;border-radius:15px 15px 20px 20px}
+.bottom{height:72px;bottom:32px;background:repeating-linear-gradient(90deg,#f7bfd2 0 18px,#ffe3ec 18px 36px);border-bottom:9px solid #e98caf}
+.top{height:55px;bottom:96px;background:#fff0f5;border-bottom:12px solid #f2a7c2;border-radius:50% 50% 12px 12px;transition:1s}
+.icing{position:absolute;bottom:135px;left:30px;width:170px;height:25px;border-radius:50%;background:#fff8fb}
+.candle{position:absolute;bottom:154px;width:9px;height:43px;background:repeating-linear-gradient(45deg,#fff 0 5px,#e58bb0 5px 10px);border-radius:4px}
+.c1{left:75px}.c2{left:110px}.c3{left:145px}
+.flame{position:absolute;bottom:198px;width:15px;height:23px;background:radial-gradient(ellipse at 50% 70%,#fff4a8 0 22%,#ffad42 45%,#f46b48 70%);border-radius:50%;animation:flicker .6s infinite alternate;filter:drop-shadow(0 0 8px #ffbd55)}
+.f1{left:72px}.f2{left:107px}.f3{left:142px}
+@keyframes flicker{to{transform:scale(.82) rotate(7deg)}}
+.cake.cut .top{transform:rotate(-12deg) translate(-12px,-5px)}
+.cake.cut .bottom{clip-path:polygon(0 0,75% 0,67% 40%,80% 100%,0 100%)}
+.cake.cut .flame{opacity:0;transition:.4s}
+.cake.cut:after{content:"🍰";position:absolute;right:-22px;bottom:70px;font-size:45px;animation:pop .7s}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;max-width:650px;margin:25px auto}
+.photo{min-height:155px;border-radius:20px;padding:16px;background:linear-gradient(145deg,#fff,#ffe0ec);border:1px solid #f2bfd2;display:flex;flex-direction:column;justify-content:center;align-items:center;box-shadow:0 8px 20px #a74a7012}
+.photo .emoji{font-size:48px}.photo p{margin:8px 0 0;font-size:15px}
+.photo:nth-child(2){background:linear-gradient(145deg,#fff,#eee3ff)}.photo:nth-child(3){background:linear-gradient(145deg,#fff,#fff0d7)}.photo:nth-child(4){background:linear-gradient(145deg,#fff,#e5f7ee)}
+.timeline{max-width:620px;margin:25px auto;text-align:left}
+.memory{padding:15px 18px;margin:12px 0;background:#fff;border-left:4px solid #e98caf;border-radius:0 16px 16px 0;box-shadow:0 5px 16px #a74a7010;line-height:1.6}
+footer{padding:55px 18px 75px;text-align:center;background:linear-gradient(#ffe7f0,#f8c9dc)}
+.tiny{font:12px Arial,sans-serif;color:#a36c82;margin-top:28px}
+@media(max-width:480px){.photo{min-height:140px;padding:10px}.note{font-size:17px}}
+</style></head>
+<body><div class="petals" id="petals"></div>
+<header><div class="hero"><div class="flowerline">🌷 🌸 🦋 🌸 🌷</div><div class="eyebrow">A little celebration made just for you</div>
+<h1>Happy Birthday<br>Aarohi!</h1><p>Today is all about smiles, flowers, sweet wishes and a little surprise made especially for you. 💗</p>
+<button class="btn" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">Start the surprise ✨</button></div></header>
+<section id="letter"><h2>A little letter 💌</h2><p class="lead">Before the cake and celebrations, there's a small wish waiting for you.</p>
+<div class="panel"><div class="flowerline">💐 💗 💐</div><div class="envelope" id="env"><span>💌</span></div>
+<button class="btn" id="openLetter">Open your letter</button><div id="letterText" class="hidden">
+<p class="note">Wishing you a day full of happiness,
+little surprises and beautiful moments.
+
+May the coming year bring you new reasons
+to smile, lots of laughter and lovely memories.
+
+Have the sweetest birthday, Aarohi! 🌸</p><div class="signature">— raj</div></div></div></section>
+<section id="cakeSection"><h2>Time for cake! 🎂</h2><p class="lead">A birthday isn't complete without a cake. Make a wish, then tap the button to cut it!</p>
+<div class="panel"><div class="cake-area"><div class="cake" id="cake"><div class="plate"></div><div class="layer bottom"></div><div class="layer top"></div><div class="icing"></div>
+<div class="candle c1"></div><div class="candle c2"></div><div class="candle c3"></div><div class="flame f1"></div><div class="flame f2"></div><div class="flame f3"></div></div></div>
+<p id="cakeCaption">Close your eyes, make a wish… ✨</p><button class="btn" id="cutCake">Cut the cake 🍰</button><p id="cakeDone" class="hidden note">Yay! First slice is yours! 💗</p></div></section>
+<section><h2>Little birthday moments 📸</h2><p class="lead">A tiny gallery of happy things to make your day brighter.</p>
+<div class="gallery"><div class="photo"><div class="emoji">🌷</div><p>A bunch of flowers for you</p></div><div class="photo"><div class="emoji">🎀</div><p>A little bundle of happiness</p></div>
+<div class="photo"><div class="emoji">🧁</div><p>Something sweet for your day</p></div><div class="photo"><div class="emoji">🦋</div><p>More reasons to smile</p></div></div>
+<p class="tiny">These are cute birthday illustrations, not personal photographs.</p></section>
+<section><h2>One more thing… 💗</h2><p class="lead">A few simple wishes for your new year.</p>
+<div class="timeline"><div class="memory">🌸 May your days be full of peace and happiness.</div><div class="memory">✨ May the things you work for slowly find their way to you.</div>
+<div class="memory">🦋 May you keep discovering new reasons to laugh and enjoy life.</div><div class="memory">💗 And may today leave you with a lovely memory.</div></div></section>
+<footer><div class="flowerline">🌺 🌼 🌺</div><h2>Keep smiling, Aarohi!</h2><p class="note">Hope your birthday is as lovely<br>as a garden full of flowers.</p>
+<div class="signature">— raj</div><p>💗 🌸 🦋 🌸 💗</p><button class="btn secondary" onclick="window.scrollTo({top:0,behavior:'smooth'})">Replay the surprise ↻</button><div class="tiny">Made with warm wishes · raj</div></footer>
+<script>
+function openLetter(){document.getElementById('env').classList.add('open');document.getElementById('letterText').classList.remove('hidden');document.getElementById('openLetter').textContent='Letter opened 💗'}
+document.getElementById('openLetter').addEventListener('click',openLetter);document.getElementById('env').addEventListener('click',openLetter);
+document.getElementById('cutCake').addEventListener('click',()=>{let c=document.getElementById('cake');if(!c.classList.contains('cut')){c.classList.add('cut');document.getElementById('cakeCaption').textContent='Wish made. Cake cut! 🎉';document.getElementById('cakeDone').classList.remove('hidden');document.getElementById('cutCake').textContent='Cake cut 💗'}});
+const symbols=['🌸','🌷','✨','💗','🌼'];for(let i=0;i<24;i++){let p=document.createElement('span');p.className='petal';p.textContent=symbols[i%symbols.length];p.style.left=Math.random()*100+'vw';p.style.animationDuration=(9+Math.random()*12)+'s';p.style.animationDelay=(-Math.random()*18)+'s';p.style.fontSize=(13+Math.random()*13)+'px';document.getElementById('petals').appendChild(p)}
+</script></body></html>
